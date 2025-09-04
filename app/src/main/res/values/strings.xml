@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Affirmations</string>
+    <string name="affirmation1">You are stronger than you think</string>
+    <string name="affirmation2">Believe in yourself</string>
+    <string name="affirmation3">Keep pushing forward</string>
+    <string name="affirmation4">Stay positive, work hard</string>
+    <string name="affirmation5">Dream it. Do it.</string>
+</resources>
